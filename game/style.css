@@ -1,0 +1,6 @@
+/* Ember Run page frame: the canvas carries the whole game. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #10182c; overflow: hidden; }
+body { display: grid; place-items: center; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+canvas { display: block; border-radius: 10px; box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55); cursor: crosshair; }
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
